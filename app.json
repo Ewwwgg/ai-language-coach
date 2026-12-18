@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "AI Language Roleplay Coach",
+    "slug": "ai-language-coach",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "languagecoach",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Дозвольте застосунку доступ до мікрофона, щоб відповідати коучу голосом."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
